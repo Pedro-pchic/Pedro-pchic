@@ -1,19 +1,24 @@
-# Hola, soy Pedro Chic
+Hola, soy Pedro Chic
+Soy desarrollador web y estudiante de Ingeniería en Sistemas en Guatemala. Desarrollo APIs y aplicaciones para gestión documental, inventario y administración. Trabajo principalmente con Laravel, Spring Boot y Angular.
+Proyectos destacados
+Portal UDEVIPO · Gestión documental
+Participé en el desarrollo del portal institucional con Laravel y Angular. Trabajé en la migración de documentos históricos desde WordPress, su clasificación para el nuevo portal y el flujo de publicación desde el panel administrativo.
+Centro Educativo · Proyecto universitario en equipo
+Sistema de gestión académica con módulos de estudiantes, docentes, cursos, inscripciones y notas. El backend usa Java 17, Spring Boot y PostgreSQL. La aplicación web usa React y Vite, y el cliente móvil está desarrollado para Android.
 
-Soy desarrollador web y estudiante de Ingeniería en Sistemas en Guatemala.
-Trabajo en aplicaciones web, APIs y sistemas de gestión documental e inventario.
+Una de mis contribuciones fue preparar un archivo de configuración de ejemplo para conectar el backend a Neon PostgreSQL mediante variables de entorno.
 
-## Proyectos destacados
+Backend · Aplicación web · Aplicación Android · Ver mi contribución
+Sistema de gestión dental · Laravel
+Aplicación web para administrar pacientes, citas e historiales clínicos. Incluye módulos de facturación y pagos.
 
-- **Portal UDEVIPO** · Participé en el desarrollo de un portal institucional
-  con Laravel y Angular. Mi trabajo incluyó la migración de documentos desde
-  WordPress y el flujo de publicación desde el panel administrativo.
-- **Centro Educativo** · Sistema de gestión para un centro educativo,
-  desarrollado en Java como proyecto universitario.
+Ver repositorio
+Microservicios · Spring Boot
+Proyecto en Java con módulos para clientes, productos, servicios y facturas. Incluye controladores para clientes y productos.
 
-## Tecnologías
-
-- **Backend:** PHP con Laravel y Java con Spring Boot
-- **Frontend:** Angular y TypeScript
-- **Bases de datos:** MySQL y PostgreSQL
-- **Herramientas:** Git y Docker
+Ver repositorio
+Tecnologías
+- Backend · PHP con Laravel y Java con Spring Boot
+- Frontend · Angular, TypeScript y React
+- Bases de datos · MySQL y PostgreSQL
+- Herramientas · Git y Docker
