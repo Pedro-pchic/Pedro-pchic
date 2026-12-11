@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hola, soy Pedro Chic
 
-<!--
-**Pedro-pchic/Pedro-pchic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy desarrollador web y estudiante de Ingeniería en Sistemas en Guatemala.
+Trabajo en aplicaciones web, APIs y sistemas de gestión documental e inventario.
 
-Here are some ideas to get you started:
+## Proyectos destacados
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Portal UDEVIPO** · Participé en el desarrollo de un portal institucional
+  con Laravel y Angular. Mi trabajo incluyó la migración de documentos desde
+  WordPress y el flujo de publicación desde el panel administrativo.
+- **Centro Educativo** · Sistema de gestión para un centro educativo,
+  desarrollado en Java como proyecto universitario.
+
+## Tecnologías
+
+- **Backend:** PHP con Laravel y Java con Spring Boot
+- **Frontend:** Angular y TypeScript
+- **Bases de datos:** MySQL y PostgreSQL
+- **Herramientas:** Git y Docker
